@@ -1,0 +1,10 @@
+# 安装包只走 Release 附件, 不进仓库 (避免仓库体积随版本累积膨胀)
+*.exe
+*.msi
+*.zip
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
