@@ -8,10 +8,10 @@
 
 ## 下载
 
-| 渠道 | 链接 |
-|---|---|
-| 蓝奏云（国内推荐） | https://wwbox.lanzoul.com/iu5hg41tbz9a　密码：`a95w` |
-| GitHub Release | [最新版本](../../../releases/latest) |
+| 渠道 | 链接 | 提取码 |
+|---|---|---|
+| 蓝奏云（国内推荐） | [点击下载](https://wwbox.lanzoul.com/iu5hg41tbz9a) | `a95w` |
+| GitHub Release | [最新版本](../../../releases/latest) | 无 |
 
 两个渠道的文件完全一致，可以用 SHA256 核对（每个版本的哈希写在对应的
 Release 说明里）：
